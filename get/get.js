@@ -11,6 +11,7 @@
     var prefs = navigator.languages || [navigator.language || ''];
     for (var i = 0; i < prefs.length; i++) {
       var c = String(prefs[i]).toLowerCase().split('-')[0];
+      if (c === 'no' || c === 'nn') c = 'nb';
       if (c === 'en') return;
       if (table[c]) { code = c; break; }
     }

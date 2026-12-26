@@ -7,6 +7,7 @@
   var prefs = navigator.languages || [navigator.language || ''], s = null, code = null;
   for (var i = 0; i < prefs.length; i++) {
     var c = String(prefs[i]).toLowerCase().split(/[-_;]/)[0];
+    if (c === 'no' || c === 'nn') c = 'nb';
     if (c === 'en') return;
     if (table[c]) { s = table[c]; code = c; break; }
   }

@@ -492,6 +492,8 @@ html.motion .feature.rise.warm:not(.settled) { will-change: opacity, transform; 
 .story-copy:lang(nl) { --fit: 14.3; }
 .story-copy:lang(fr) { --fit: 13.7; }
 .story-copy:lang(es) { --fit: 14.6; }
+.story-copy:lang(it) { --fit: 14.3; }
+.story-copy:lang(pt) { --fit: 14.35; }
 
 .lang-nav { display: flex; justify-content: center; }
 .lang-pick { position: relative; display: inline-block; text-align: left; }
@@ -520,4 +522,10 @@ html.motion .feature.rise.warm:not(.settled) { will-change: opacity, transform; 
 .site-menu:lang(es) { --menu-fit: 11.9; }
 .site-menu:lang(ja) { --menu-fit: 13.5; }
 .site-menu:lang(ko) { --menu-fit: 4.6; }
+.site-menu:lang(it) { --menu-fit: 9.2; }
+.site-menu:lang(pt) { --menu-fit: 11.95; }
+.site-menu:lang(sv) { --menu-fit: 8.2; }
+.site-menu:lang(nb) { --menu-fit: 9.45; }
+.site-menu:lang(da) { --menu-fit: 10.4; }
+.site-menu:lang(fi) { --menu-fit: 10.1; }
 .site-menu ul.lp-list { display: block; gap: 0; text-align: left; }

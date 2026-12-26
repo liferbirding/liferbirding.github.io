@@ -64,6 +64,8 @@
       picks.forEach(function (o) { if (o !== d) close(o); });
       d.open = true;
       place(d);
+      var list = d.querySelector('.lp-list'), now = list.querySelector('a[aria-current]');
+      if (now) list.scrollTop = now.offsetTop - (list.clientHeight - now.offsetHeight) / 2;
     });
     sum.addEventListener('keydown', function (e) {
       if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
